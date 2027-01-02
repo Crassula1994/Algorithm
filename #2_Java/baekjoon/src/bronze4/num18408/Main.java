@@ -1,4 +1,4 @@
-package bronze4.num18404;
+package bronze4.num18408;
 
 // 필요한 패키지 불러오기
 import java.io.BufferedReader;
